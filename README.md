@@ -18,4 +18,4 @@ I'm obsessed with finding patterns in data: exploration is my favourite phase, w
 
 ## 📫 Reach me
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/), where I also share updates on my projects.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/simone-morra-261b36233/), where I also share updates on my projects.
