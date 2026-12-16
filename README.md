@@ -12,7 +12,7 @@ I'm obsessed with finding patterns in data: exploration is my favourite phase, w
 ## 🛠️ Tools
 
 - **Languages:** Python · SQL · MATLAB
-- **Data science:** pandas · NumPy · scikit-learn · TensorFlow/Keras · Matplotlib · seaborn · MNE-Python · Jupyter
+- **Data science:** pandas · NumPy · scikit-learn · TensorFlow · Keras · Pytorch · Matplotlib · seaborn · MNE-Python · Jupyter
 - **AI & apps:** Azure OpenAI · FastAPI · Streamlit
 - **Cloud & DevOps:** Azure DevOps · Docker · Kubernetes · CI/CD pipelines · Git
 
