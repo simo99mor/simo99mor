@@ -7,7 +7,9 @@ I'm obsessed with finding patterns in data: exploration is my favourite phase, w
 ## 🔭 What I'm working on
 
 - Building my [Data Science Portfolio](https://github.com/simo99mor/Data-Science-Portfolio) with projects on Danish data
-- Learning Danish (currently A1, Module 1 exam at Sprogskole in February
+- Learning Danish: currently A1, Module 1 exam at Sprogskole in February.
+- Content Creation to increase self confidence: my profile: [simo_inprog
+](https://www.instagram.com/simo_inprog/)
 
 ## 🛠️ Tools
 
