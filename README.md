@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**simo99mor/simo99mor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I am a Biomedical engineer turned data scientist, based in Odense 🇩🇰 and open to Data Science roles across Denmark.**
 
-Here are some ideas to get you started:
+I'm obsessed with finding patterns in data: exploration is my favourite phase, when I understand the data, spot the patterns and figure out which features can be exploited later. I love working with time series signals, and I code for fun too, mostly silly Python games or whatever project idea comes to my mind.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm working on
+
+- Building my [Data Science Portfolio](https://github.com/simo99mor/Data-Science-Portfolio) with projects on real-world data
+- Learning Danish (currently A1, Module 1 exam at Sprogskole in February
+
+## 🛠️ Tools
+
+- **Languages:** Python · SQL · MATLAB
+- **Data science:** pandas · NumPy · scikit-learn · TensorFlow/Keras · Matplotlib · seaborn · MNE-Python · Jupyter
+- **AI & apps:** Azure OpenAI · FastAPI · Streamlit
+- **Cloud & DevOps:** Azure DevOps · Docker · Kubernetes · CI/CD pipelines · Git
+
+## 📫 Reach me
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/), where I also share updates on my projects.
